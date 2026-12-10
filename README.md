@@ -1,6 +1,6 @@
 # symfony-data-sync-demo
 
-Version: 2.0.12
+Version: 2.0.13
 
 Demo definitions showing every case of the symfony-data-sync-ds screens
 
