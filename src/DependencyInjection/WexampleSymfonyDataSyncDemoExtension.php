@@ -61,14 +61,4 @@ class WexampleSymfonyDataSyncDemoExtension extends AbstractWexampleSymfonyExtens
 
         $container->prependExtensionConfig('wexample_symfony_data_sync', ['definitions' => self::getDefinitions()]);
     }
-
-    public function load(
-        array $configs,
-        ContainerBuilder $container
-    ): void {
-        $this->loadConfig(
-            __DIR__,
-            $container
-        );
-    }
 }
